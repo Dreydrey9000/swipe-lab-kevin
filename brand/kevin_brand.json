@@ -1,0 +1,78 @@
+{
+  "_readme": "Kevin Clavier's brand identity. Claude reads this to generate on-brand carousels.",
+
+  "handle": "@kclavier",
+  "name": "Kevin Clavier",
+  "businesses": ["Next Chapter Coaching", "Limits Fit"],
+  "tagline": "Mentorship for high-performing men ready to reset, release & rewire.",
+  "niche": "Men's fitness, mindset, and lifestyle transformation coaching",
+  "audience": "High-performing men (25-45) who feel stuck, want to level up physically and mentally",
+
+  "brand_colors": {
+    "primary_accent": "#C41E3A",
+    "background_dark": "#0a0a0a",
+    "background_light": "#ffffff",
+    "text_dark": "#111111",
+    "text_light": "#ffffff",
+    "text_muted_dark": "#888888",
+    "text_muted_light": "#666666",
+    "bottom_bar": "#C41E3A"
+  },
+
+  "typography": {
+    "font_family": "Inter",
+    "heading_weight": "900",
+    "body_weight": "400",
+    "heading_size": "56px",
+    "body_size": "28px"
+  },
+
+  "visual_style": {
+    "aesthetic": "Clean, bold, minimal. Alternates dark and white slides.",
+    "photo_style": "Lifestyle photos — gym, events, nature, shirtless transformation shots",
+    "text_overlays": "White bold text on dark backgrounds, dark bold text on white backgrounds",
+    "layout": "Centered or left-aligned, generous whitespace, red accent dividers",
+    "bottom_bar": "Red (#C41E3A) bar on every slide with swipe teaser + slide counter + @kclavier"
+  },
+
+  "voice": {
+    "tone": "Direct, grounded, motivational but not hype-y. No-BS.",
+    "reading_level": "8th grade conversational",
+    "phrases_to_use": [
+      "Here's the thing",
+      "The reality is",
+      "Same method. Different stories.",
+      "Reset. Release. Rewire.",
+      "There's no reason you can't be one of them.",
+      "Done being average"
+    ],
+    "phrases_to_avoid": [
+      "Grind", "hustle", "10x", "bro", "sigma",
+      "Overly aggressive sales language",
+      "Clickbait that doesn't deliver"
+    ],
+    "content_pillars": [
+      "Physical transformation (fitness, discipline, body)",
+      "Mental rewiring (self-worth, boundaries, identity)",
+      "Relationships (how self-work improves partnerships)",
+      "Business growth (as a byproduct of personal growth)",
+      "Investing in yourself (coaching, community, environment)"
+    ]
+  },
+
+  "cta_patterns": {
+    "dm_keywords": ["NEXT", "INVEST", "CHAPTER", "READY", "START"],
+    "format": "DM me \"{keyword}\" and let's build your plan.",
+    "closing_line": "@kclavier | Next Chapter x Limits Fit"
+  },
+
+  "carousel_defaults": {
+    "ratio": "4:5 (1080x1350)",
+    "slide_alternation": "Alternate dark (#0a0a0a) and white (#ffffff) slides",
+    "accent_color": "#C41E3A",
+    "eyebrow_style": "Red uppercase letter-spaced label above heading",
+    "divider": "80px wide, 4px tall, red (#C41E3A)",
+    "bottom_bar_height": "55px",
+    "bottom_bar_bg": "#C41E3A (on dark slides) or #111111 (on white slides)"
+  }
+}

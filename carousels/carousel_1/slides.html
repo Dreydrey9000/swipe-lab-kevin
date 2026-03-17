@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+  
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  
+  .slide {
+    width: 1080px;
+    height: 1350px;
+    position: relative;
+    overflow: hidden;
+    font-family: 'Inter', sans-serif;
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
+
+  /* SLIDE 1 — Hook */
+  .slide-1 {
+    background: linear-gradient(180deg, #0a0a0a 0%, #1a1a1a 100%);
+    color: white;
+    text-align: center;
+    padding: 80px;
+  }
+  .slide-1 .eyebrow {
+    font-size: 28px;
+    font-weight: 600;
+    color: #C41E3A;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+  }
+  .slide-1 h1 {
+    font-size: 82px;
+    font-weight: 900;
+    line-height: 1.05;
+    margin-bottom: 30px;
+  }
+  .slide-1 h1 span {
+    color: #C41E3A;
+  }
+  .slide-1 .subtitle {
+    font-size: 32px;
+    font-weight: 400;
+    color: #999;
+    margin-bottom: 60px;
+  }
+  .slide-1 .swipe {
+    font-size: 22px;
+    color: #666;
+    letter-spacing: 2px;
+  }
+
+  /* MONTH SLIDES */
+  .month-slide {
+    background: #0a0a0a;
+    color: white;
+    padding: 70px;
+    text-align: left;
+  }
+  .month-label {
+    font-size: 20px;
+    font-weight: 700;
+    color: #C41E3A;
+    letter-spacing: 6px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+  }
+  .month-name {
+    font-size: 64px;
+    font-weight: 900;
+    margin-bottom: 40px;
+    color: white;
+  }
+  .month-divider {
+    width: 80px;
+    height: 4px;
+    background: #C41E3A;
+    margin-bottom: 40px;
+  }
+  .action-item {
+    font-size: 36px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #f0f0f0;
+  }
+  .action-item .emoji {
+    margin-right: 12px;
+  }
+  .mindset {
+    font-size: 28px;
+    color: #888;
+    font-style: italic;
+    margin-top: 30px;
+    padding-left: 20px;
+    border-left: 3px solid #C41E3A;
+  }
+  .cost-tag {
+    position: absolute;
+    bottom: 100px;
+    right: 70px;
+    font-size: 48px;
+    font-weight: 900;
+    color: #C41E3A;
+  }
+  .vs-tag {
+    position: absolute;
+    bottom: 160px;
+    right: 70px;
+    font-size: 22px;
+    color: #555;
+    letter-spacing: 2px;
+  }
+
+  /* CTA Slide */
+  .cta-slide {
+    background: linear-gradient(180deg, #0a0a0a 0%, #1a0a0e 100%);
+    color: white;
+    text-align: center;
+    padding: 80px;
+  }
+  .cta-slide h2 {
+    font-size: 58px;
+    font-weight: 900;
+    line-height: 1.2;
+    margin-bottom: 40px;
+  }
+  .cta-slide h2 span {
+    color: #C41E3A;
+  }
+  .cta-slide .handle {
+    font-size: 36px;
+    font-weight: 700;
+    color: #C41E3A;
+    margin-bottom: 20px;
+  }
+  .cta-slide .action {
+    font-size: 28px;
+    color: #999;
+  }
+
+  /* Bottom bar */
+  .bottom-bar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 60px;
+    background: #C41E3A;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 40px;
+    font-size: 18px;
+    font-weight: 700;
+    color: white;
+  }
+</style>
+</head>
+<body>
+
+<!-- SLIDE 1: HOOK -->
+<div class="slide slide-1" id="slide1">
+  <div class="eyebrow">NEXT CHAPTER</div>
+  <h1>THE YEAR<br>THAT <span>CHANGES</span><br>EVERYTHING</h1>
+  <div class="subtitle">A month-by-month breakdown of what<br>actually happens when you commit.</div>
+  <div class="swipe">SWIPE TO SEE THE JOURNEY →</div>
+  <div class="bottom-bar">
+    <span>@kclavier</span>
+    <span>1/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 2: JANUARY -->
+<div class="slide month-slide" id="slide2">
+  <div class="month-label">MONTH 01</div>
+  <div class="month-name">January</div>
+  <div class="month-divider"></div>
+  <div class="action-item">You finally sign up for a coach.</div>
+  <div class="action-item">You're scared. You feel like a fraud.</div>
+  <div class="action-item">But you show up anyway.</div>
+  <div class="mindset">"I don't know if I can actually do this."</div>
+  <div class="vs-tag">THE OLD YOU WOULD HAVE</div>
+  <div class="cost-tag">Quit here.</div>
+  <div class="bottom-bar">
+    <span>the real journey →</span>
+    <span>2/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 3: FEBRUARY -->
+<div class="slide month-slide" id="slide3">
+  <div class="month-label">MONTH 02</div>
+  <div class="month-name">February</div>
+  <div class="month-divider"></div>
+  <div class="action-item">You cut the drinking.</div>
+  <div class="action-item">You start waking up at 5:30 AM.</div>
+  <div class="action-item">Nobody notices yet. That's the point.</div>
+  <div class="mindset">"This is lonely. But it's working."</div>
+  <div class="vs-tag">COMFORT ZONE</div>
+  <div class="cost-tag">Gone.</div>
+  <div class="bottom-bar">
+    <span>keep going →</span>
+    <span>3/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 4: APRIL -->
+<div class="slide month-slide" id="slide4">
+  <div class="month-label">MONTH 04</div>
+  <div class="month-name">April</div>
+  <div class="month-divider"></div>
+  <div class="action-item">Your body is changing.</div>
+  <div class="action-item">People start asking what you're doing.</div>
+  <div class="action-item">Your energy is through the roof.</div>
+  <div class="mindset">"I should have started years ago."</div>
+  <div class="vs-tag">COMPOUND EFFECT</div>
+  <div class="cost-tag">Kicking in.</div>
+  <div class="bottom-bar">
+    <span>it gets better →</span>
+    <span>4/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 5: JUNE -->
+<div class="slide month-slide" id="slide5">
+  <div class="month-label">MONTH 06</div>
+  <div class="month-name">June</div>
+  <div class="month-divider"></div>
+  <div class="action-item">You drop the anxiety medication.</div>
+  <div class="action-item">Boundaries are set. Toxic people — gone.</div>
+  <div class="action-item">You feel like a different person.</div>
+  <div class="mindset">"The old me wouldn't recognize who I'm becoming."</div>
+  <div class="vs-tag">RESET. RELEASE.</div>
+  <div class="cost-tag">Rewire.</div>
+  <div class="bottom-bar">
+    <span>halfway there →</span>
+    <span>5/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 6: AUGUST -->
+<div class="slide month-slide" id="slide6">
+  <div class="month-label">MONTH 08</div>
+  <div class="month-name">August</div>
+  <div class="month-divider"></div>
+  <div class="action-item">You post your transformation.</div>
+  <div class="action-item">DMs blow up. People want YOUR help.</div>
+  <div class="action-item">Your confidence is unrecognizable.</div>
+  <div class="mindset">"I'm not the same guy. And I'm proud of that."</div>
+  <div class="vs-tag">THE SHIFT</div>
+  <div class="cost-tag">Happened.</div>
+  <div class="bottom-bar">
+    <span>the payoff →</span>
+    <span>6/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 7: OCTOBER -->
+<div class="slide month-slide" id="slide7">
+  <div class="month-label">MONTH 10</div>
+  <div class="month-name">October</div>
+  <div class="month-divider"></div>
+  <div class="action-item">Your relationship improves.</div>
+  <div class="action-item">Your business grows because YOU grew.</div>
+  <div class="action-item">You realize fitness was never just about the gym.</div>
+  <div class="mindset">"Everything changed because I changed."</div>
+  <div class="vs-tag">IT WAS NEVER ABOUT</div>
+  <div class="cost-tag">The weight.</div>
+  <div class="bottom-bar">
+    <span>almost there →</span>
+    <span>7/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 8: DECEMBER -->
+<div class="slide month-slide" id="slide8">
+  <div class="month-label">MONTH 12</div>
+  <div class="month-name">December</div>
+  <div class="month-divider"></div>
+  <div class="action-item">Same 365 days everyone else had.</div>
+  <div class="action-item">But you chose differently.</div>
+  <div class="action-item" style="color: #C41E3A; font-size: 44px; margin-top: 20px;">You chose your Next Chapter.</div>
+  <div class="mindset">"I finally feel like myself."</div>
+  <div class="bottom-bar">
+    <span>@kclavier</span>
+    <span>8/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 9: CONTRAST -->
+<div class="slide" id="slide9" style="background: #0a0a0a; color: white; padding: 70px;">
+  <div style="text-align: center; margin-bottom: 50px;">
+    <div style="font-size: 24px; color: #C41E3A; letter-spacing: 4px; font-weight: 700;">THE DIFFERENCE</div>
+  </div>
+  <div style="display: flex; gap: 40px; width: 100%;">
+    <div style="flex: 1; padding: 40px; border: 2px solid #333; border-radius: 16px;">
+      <div style="font-size: 28px; color: #555; font-weight: 700; margin-bottom: 30px;">THE GUY WHO WAITS</div>
+      <div style="font-size: 26px; color: #666; line-height: 2;">
+        ✗ Same body in December<br>
+        ✗ Same excuses on repeat<br>
+        ✗ Same anxiety, same habits<br>
+        ✗ Same "I'll start Monday"<br>
+        ✗ Same unfulfilled potential
+      </div>
+    </div>
+    <div style="flex: 1; padding: 40px; border: 2px solid #C41E3A; border-radius: 16px; background: rgba(196,30,58,0.05);">
+      <div style="font-size: 28px; color: #C41E3A; font-weight: 700; margin-bottom: 30px;">THE GUY WHO STARTS</div>
+      <div style="font-size: 26px; color: #f0f0f0; line-height: 2;">
+        ✓ Transformed physique<br>
+        ✓ Mental clarity + confidence<br>
+        ✓ Stronger relationships<br>
+        ✓ Business leveled up<br>
+        ✓ Became who he was meant to be
+      </div>
+    </div>
+  </div>
+  <div class="bottom-bar">
+    <span>which one are you? →</span>
+    <span>9/10</span>
+  </div>
+</div>
+
+<!-- SLIDE 10: CTA -->
+<div class="slide cta-slide" id="slide10">
+  <div style="font-size: 24px; color: #C41E3A; letter-spacing: 4px; font-weight: 700; margin-bottom: 40px;">YOUR NEXT CHAPTER STARTS NOW</div>
+  <h2>Stop waiting for the<br><span>"right time."</span><br>It was yesterday.</h2>
+  <div class="handle">@kclavier</div>
+  <div class="action">DM me "NEXT" and let's build your plan.</div>
+  <div style="margin-top: 60px; font-size: 22px; color: #555;">Next Chapter Coaching × Limits Fit</div>
+  <div class="bottom-bar">
+    <span>@kclavier</span>
+    <span>10/10</span>
+  </div>
+</div>
+
+</body>
+</html>
